@@ -4,16 +4,21 @@
     "username": "omrawat23",
     "featuredRepos": [
       {
-        "repo": "elevatebox",
+        "repo": "paperstocks",
         "solidButton": true,
         "ctaLabel": "Visit project",
         "ctaArrow": null,
         "showRepoPath": false,
-        "projectUrl": "https://project.omrawat.in",
+        "projectUrl": "https://paperstocks.in",
         "showBanner": true,
         "autoOgImage": false,
         "ogSourceUrl": "",
-        "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/elevatebox.jpg"
+        "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/paperstocks.jpg",
+        "static": {
+          "name": "PaperStocks",
+          "description": "Paper trading for Indian markets: live NSE, BSE, F&O and MCX prices with real order rules",
+          "language": "TypeScript"
+        }
       },
       {
         "repo": "cinenova-v2",
@@ -26,10 +31,33 @@
         "autoOgImage": false,
         "ogSourceUrl": "",
         "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/cinenova.jpg"
+      },
+      {
+        "repo": "elevatebox",
+        "solidButton": true,
+        "ctaLabel": "Visit project",
+        "ctaArrow": null,
+        "showRepoPath": false,
+        "projectUrl": "https://project.omrawat.in",
+        "showBanner": true,
+        "autoOgImage": false,
+        "ogSourceUrl": "",
+        "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/elevatebox.jpg"
+      },
+      {
+        "repo": "taskflow",
+        "solidButton": true,
+        "ctaLabel": "Visit project",
+        "ctaArrow": null,
+        "showRepoPath": false,
+        "projectUrl": "https://taskflow.omrawat.in",
+        "showBanner": true,
+        "autoOgImage": false,
+        "ogSourceUrl": "",
+        "bannerUrl": ""
       }
     ],
     "moreRepos": [
-      "taskflow",
       "feedback",
       "trading",
       "npm-chart"

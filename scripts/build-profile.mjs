@@ -38,7 +38,7 @@ function wrap(text, max = 42, lines = 2) {
     if (`${line} ${word}`.trim().length > max && line) {
       out.push(line);
       line = word;
-      if (out.length === lines - 1) break;
+      if (out.length === lines) { line = ''; break; }
     } else line = `${line} ${word}`.trim();
   }
   if (out.length < lines && line) out.push(line);
