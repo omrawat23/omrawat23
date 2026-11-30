@@ -55,11 +55,15 @@ async function githubJson(endpoint) {
 }
 
 async function loadGithubData() {
-  const names = [...new Set([...github.featuredRepos.map(repoKey), ...github.moreRepos.map(repoKey)])];
+  // Private repositories can't be read by the API token, so an entry may carry its own card data in `static`.
+  const statics = Object.fromEntries([...github.featuredRepos, ...github.moreRepos]
+    .filter((entry) => typeof entry === 'object' && entry.static)
+    .map((entry) => [entry.repo, { name: entry.repo, full_name: `${github.username}/${entry.repo}`, html_url: entry.projectUrl, stargazers_count: 0, forks_count: 0, topics: [], ...entry.static }]));
+  const names = [...new Set([...github.featuredRepos.map(repoKey), ...github.moreRepos.map(repoKey)])].filter((name) => !statics[name]);
   try {
     const rawUser = await githubJson(`/users/${github.username}`);
     const user = { login: rawUser.login, public_repos: rawUser.public_repos, followers: rawUser.followers, following: rawUser.following };
-    const repos = {};
+    const repos = { ...statics };
     await Promise.all(names.map(async (entry) => {
       const [owner, name] = entry.includes('/') ? entry.split('/') : [github.username, entry];
       const repo = await githubJson(`/repos/${owner}/${name}`);
@@ -453,6 +457,7 @@ const featured = (await Promise.all(github.featuredRepos.map(async (entry) => {
   return { ...repo, __options: option, __banner: await loadBanner(option, repo) };
 }))).filter(Boolean);
 const more = github.moreRepos.map((entry) => data.repos[repoKey(entry)]).filter(Boolean);
+for (const repo of [...featured, ...more]) if (!repo.updated_at) repo.updated_at = new Date().toISOString();
 const links = profile.links.slice(0, 6);
 async function writeTheme(name, palette) {
   c = palette;
