@@ -31,36 +31,14 @@
         "autoOgImage": false,
         "ogSourceUrl": "",
         "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/cinenova.jpg"
-      },
-      {
-        "repo": "elevatebox",
-        "solidButton": true,
-        "ctaLabel": "Visit project",
-        "ctaArrow": null,
-        "showRepoPath": false,
-        "projectUrl": "https://project.omrawat.in",
-        "showBanner": true,
-        "autoOgImage": false,
-        "ogSourceUrl": "",
-        "bannerUrl": "https://raw.githubusercontent.com/omrawat23/omrawat23/main/profile/banners/elevatebox.jpg"
-      },
-      {
-        "repo": "taskflow",
-        "solidButton": true,
-        "ctaLabel": "Visit project",
-        "ctaArrow": null,
-        "showRepoPath": false,
-        "projectUrl": "https://taskflow.omrawat.in",
-        "showBanner": true,
-        "autoOgImage": false,
-        "ogSourceUrl": "",
-        "bannerUrl": ""
       }
     ],
     "moreRepos": [
+      "elevatebox",
       "feedback",
       "trading",
-      "npm-chart"
+      "npm-chart",
+      "taskflow"
     ]
   },
   "projects": {

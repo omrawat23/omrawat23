@@ -38,17 +38,6 @@
       "updated_at": "2026-11-15T15:08:11Z",
       "topics": []
     },
-    "npm-chart": {
-      "name": "npm-chart",
-      "full_name": "omrawat23/npm-chart",
-      "html_url": "https://github.com/omrawat23/npm-chart",
-      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:48Z",
-      "topics": []
-    },
     "trading": {
       "name": "trading",
       "full_name": "omrawat23/trading",
@@ -80,6 +69,17 @@
       "stargazers_count": 1,
       "forks_count": 0,
       "updated_at": "2026-11-30T17:41:47Z",
+      "topics": []
+    },
+    "npm-chart": {
+      "name": "npm-chart",
+      "full_name": "omrawat23/npm-chart",
+      "html_url": "https://github.com/omrawat23/npm-chart",
+      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T17:41:48Z",
       "topics": []
     }
   }
