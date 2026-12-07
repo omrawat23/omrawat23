@@ -1,7 +1,7 @@
 {
   "user": {
     "login": "omrawat23",
-    "public_repos": 66,
+    "public_repos": 65,
     "followers": 10,
     "following": 39
   },
@@ -27,37 +27,15 @@
       "updated_at": "2026-11-30T17:41:45Z",
       "topics": []
     },
-    "trading": {
-      "name": "trading",
-      "full_name": "omrawat23/trading",
-      "html_url": "https://github.com/omrawat23/trading",
-      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
-      "language": "TypeScript",
+    "elevatebox": {
+      "name": "elevatebox",
+      "full_name": "omrawat23/elevatebox",
+      "html_url": "https://github.com/omrawat23/elevatebox",
+      "description": "Ananya: outbound AI voice sales agent that qualifies leads in Hindi, English and Telugu",
+      "language": null,
       "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:46Z",
-      "topics": []
-    },
-    "taskflow": {
-      "name": "taskflow",
-      "full_name": "omrawat23/taskflow",
-      "html_url": "https://github.com/omrawat23/taskflow",
-      "description": "Full-stack MERN task manager: Express 5 + React 19, shared Zod contract, cookie auth with rotating refresh tokens, 58 tests, CI quality gates",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-11-15T15:08:11Z",
-      "topics": []
-    },
-    "npm-chart": {
-      "name": "npm-chart",
-      "full_name": "omrawat23/npm-chart",
-      "html_url": "https://github.com/omrawat23/npm-chart",
-      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:48Z",
+      "updated_at": "2026-11-30T17:43:30Z",
       "topics": []
     },
     "feedback": {
@@ -71,15 +49,37 @@
       "updated_at": "2026-11-30T17:41:47Z",
       "topics": []
     },
-    "elevatebox": {
-      "name": "elevatebox",
-      "full_name": "omrawat23/elevatebox",
-      "html_url": "https://github.com/omrawat23/elevatebox",
-      "description": "Ananya: outbound AI voice sales agent that qualifies leads in Hindi, English and Telugu",
-      "language": null,
+    "npm-chart": {
+      "name": "npm-chart",
+      "full_name": "omrawat23/npm-chart",
+      "html_url": "https://github.com/omrawat23/npm-chart",
+      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
+      "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-11-30T17:43:30Z",
+      "updated_at": "2026-11-30T17:41:48Z",
+      "topics": []
+    },
+    "taskflow": {
+      "name": "taskflow",
+      "full_name": "omrawat23/taskflow",
+      "html_url": "https://github.com/omrawat23/taskflow",
+      "description": "Full-stack MERN task manager: Express 5 + React 19, shared Zod contract, cookie auth with rotating refresh tokens, 58 tests, CI quality gates",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-15T15:08:11Z",
+      "topics": []
+    },
+    "trading": {
+      "name": "trading",
+      "full_name": "omrawat23/trading",
+      "html_url": "https://github.com/omrawat23/trading",
+      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T17:41:46Z",
       "topics": []
     }
   }
