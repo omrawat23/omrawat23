@@ -16,6 +16,17 @@
       "description": "Paper trading for Indian markets: live NSE, BSE, F&O and MCX prices with real order rules",
       "language": "TypeScript"
     },
+    "trading": {
+      "name": "trading",
+      "full_name": "omrawat23/trading",
+      "html_url": "https://github.com/omrawat23/trading",
+      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T17:41:46Z",
+      "topics": []
+    },
     "cinenova-v2": {
       "name": "cinenova-v2",
       "full_name": "omrawat23/cinenova-v2",
@@ -38,17 +49,6 @@
       "updated_at": "2026-11-30T17:43:30Z",
       "topics": []
     },
-    "feedback": {
-      "name": "feedback",
-      "full_name": "omrawat23/feedback",
-      "html_url": "https://github.com/omrawat23/feedback",
-      "description": "Feedbackify: embeddable feedback widget and dashboard. Next.js, Drizzle, NextAuth",
-      "language": "TypeScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:47Z",
-      "topics": []
-    },
     "npm-chart": {
       "name": "npm-chart",
       "full_name": "omrawat23/npm-chart",
@@ -60,6 +60,17 @@
       "updated_at": "2026-11-30T17:41:48Z",
       "topics": []
     },
+    "feedback": {
+      "name": "feedback",
+      "full_name": "omrawat23/feedback",
+      "html_url": "https://github.com/omrawat23/feedback",
+      "description": "Feedbackify: embeddable feedback widget and dashboard. Next.js, Drizzle, NextAuth",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T17:41:47Z",
+      "topics": []
+    },
     "taskflow": {
       "name": "taskflow",
       "full_name": "omrawat23/taskflow",
@@ -69,17 +80,6 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "updated_at": "2026-11-15T15:08:11Z",
-      "topics": []
-    },
-    "trading": {
-      "name": "trading",
-      "full_name": "omrawat23/trading",
-      "html_url": "https://github.com/omrawat23/trading",
-      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:46Z",
       "topics": []
     }
   }
