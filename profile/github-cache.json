@@ -16,17 +16,6 @@
       "description": "Paper trading for Indian markets: live NSE, BSE, F&O and MCX prices with real order rules",
       "language": "TypeScript"
     },
-    "cinenova-v2": {
-      "name": "cinenova-v2",
-      "full_name": "omrawat23/cinenova-v2",
-      "html_url": "https://github.com/omrawat23/cinenova-v2",
-      "description": "CineNova: movie and TV discovery app. React + TanStack Query client, Express API, Firebase auth",
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:45Z",
-      "topics": []
-    },
     "elevatebox": {
       "name": "elevatebox",
       "full_name": "omrawat23/elevatebox",
@@ -38,15 +27,26 @@
       "updated_at": "2026-11-30T17:43:30Z",
       "topics": []
     },
-    "npm-chart": {
-      "name": "npm-chart",
-      "full_name": "omrawat23/npm-chart",
-      "html_url": "https://github.com/omrawat23/npm-chart",
-      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
+    "cinenova-v2": {
+      "name": "cinenova-v2",
+      "full_name": "omrawat23/cinenova-v2",
+      "html_url": "https://github.com/omrawat23/cinenova-v2",
+      "description": "CineNova: movie and TV discovery app. React + TanStack Query client, Express API, Firebase auth",
       "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:48Z",
+      "updated_at": "2026-11-30T17:41:45Z",
+      "topics": []
+    },
+    "trading": {
+      "name": "trading",
+      "full_name": "omrawat23/trading",
+      "html_url": "https://github.com/omrawat23/trading",
+      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-11-30T17:41:46Z",
       "topics": []
     },
     "taskflow": {
@@ -71,15 +71,15 @@
       "updated_at": "2026-11-30T17:41:47Z",
       "topics": []
     },
-    "trading": {
-      "name": "trading",
-      "full_name": "omrawat23/trading",
-      "html_url": "https://github.com/omrawat23/trading",
-      "description": "Trading workspace: Astro portfolio with verified P&L, plus a TypeScript paper-trading bot",
+    "npm-chart": {
+      "name": "npm-chart",
+      "full_name": "omrawat23/npm-chart",
+      "html_url": "https://github.com/omrawat23/npm-chart",
+      "description": "Charts the download history of any npm package. Next.js + shadcn/ui",
       "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-11-30T17:41:46Z",
+      "updated_at": "2026-11-30T17:41:48Z",
       "topics": []
     }
   }
